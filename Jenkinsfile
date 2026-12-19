@@ -14,7 +14,7 @@ pipeline{
                 stage("Login to Docker Hub"){
                         steps{
 				script {
-					withCredentials([usernamePassword(credentialsId: 'docker-cred', passwordVariable: 'DOCKER_PASSWORD', usernameVariable: 'DOCKER_USERNAME')]) {
+					withCredentials([usernamePassword(credentialsId: 'docker_4435', passwordVariable: 'DOCKER_PASSWORD', usernameVariable: 'DOCKER_USERNAME')]) {
 					sh "echo ${DOCKER_PASSWORD} | docker login -u ${DOCKER_USERNAME} --password-stdin "
 					}
 				} 
