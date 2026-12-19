@@ -8,7 +8,7 @@ pipeline{
 		}
                 stage("Build Docker Image"){
                         steps{
-				sh 'docker build -t firstnamelastname1054/project2:${BUILD_NUMBER}'
+				sh 'docker build -t firstnamelastname4435/project2:${BUILD_NUMBER}'
                         }
                 }
                 stage("Login to Docker Hub"){
@@ -22,12 +22,12 @@ pipeline{
                 }
                 stage("Push Image to Docker"){
                         steps{
-				sh 'docker push firstnamelastname1054/project2:${BUILD_NUMBER}'
+				sh 'docker push firstnamelastname4435/project2:${BUILD_NUMBER}'
                         }	
                 }
 		stage("Update image to minikube"){
                         steps{
-                                sh 'kubectl set image deoplyment proj2 project2=firstnamelastname1054/project2:${BUILD_NUMBER}'
+                                sh 'kubectl set image deoplyment proj2 project2=firstnamelastname4435/project2:${BUILD_NUMBER}'
                         }
                 }
 
