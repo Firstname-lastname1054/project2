@@ -27,7 +27,7 @@ pipeline{
                 }
 		stage("Update image to minikube"){
                         steps{
-                                sh 'kubectl set image deoplyment proj2 httpd=firstnamelastname4435/project2:${BUILD_NUMBER}'
+                                sh 'kubectl set image deoployment proj2 httpd=firstnamelastname4435/project2:${BUILD_NUMBER}'
                         }
                 }
 
